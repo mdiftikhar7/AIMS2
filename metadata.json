@@ -1,0 +1,6 @@
+{
+  "name": "FinTrix BD - Bangladesh Business Accounting & ERP",
+  "description": "FinTrix BD - Comprehensive Bangladesh format business accounting and ERP software with vouchers (JV, PV, RV, CV), NBR Mushak 6.3 invoices, scheduled bank reconciliation, ledger, trial balance, P&L, balance sheet, and custom report builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
